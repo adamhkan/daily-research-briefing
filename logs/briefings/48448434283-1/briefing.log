@@ -1,0 +1,17 @@
+Rotated text discovered. Output will be incomplete.
+Ignoring wrong pointing object 6 0 (offset 0)
+Ignoring wrong pointing object 8 0 (offset 0)
+Ignoring wrong pointing object 10 0 (offset 0)
+Ignoring wrong pointing object 18 0 (offset 0)
+Ignoring wrong pointing object 44 0 (offset 0)
+Ignoring wrong pointing object 46 0 (offset 0)
+Ignoring wrong pointing object 48 0 (offset 0)
+Ignoring wrong pointing object 79 0 (offset 0)
+Affiliation coverage: {'matched': 31, 'no_match': 186, 'unresolved': 36, 'source_unavailable': 0}
+Affiliation resolution: {'filter_match': 31, 'no_recognized_filter_match': 186, 'incomplete_extraction': 18, 'no_usable_evidence': 18}
+Affiliation extraction: {'complete': 216, 'incomplete': 19, 'no_usable_evidence': 18}
+API usage: {'sdk_requests': 40, 'input_tokens': 251049, 'output_tokens': 103240, 'cached_input_tokens': 0, 'reasoning_tokens': 48582}
+Wrote markdown briefing: reports/2026-12-09/2026-12-09.md
+Wrote structured briefing: reports/2026-12-09/2026-12-09.json
+Wrote HTML briefing: reports/2026-12-09/2026-12-09.html
+Wrote dashboard index: reports/index.html
