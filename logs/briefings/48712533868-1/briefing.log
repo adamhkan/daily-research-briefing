@@ -1,0 +1,21 @@
+Ignoring wrong pointing object 7 0 (offset 0)
+Ignoring wrong pointing object 9 0 (offset 0)
+Ignoring wrong pointing object 11 0 (offset 0)
+Ignoring wrong pointing object 13 0 (offset 0)
+Ignoring wrong pointing object 15 0 (offset 0)
+Ignoring wrong pointing object 44 0 (offset 0)
+Ignoring wrong pointing object 112 0 (offset 0)
+Ignoring wrong pointing object 114 0 (offset 0)
+Ignoring wrong pointing object 116 0 (offset 0)
+Ignoring wrong pointing object 118 0 (offset 0)
+Ignoring wrong pointing object 122 0 (offset 0)
+Ignoring wrong pointing object 144 0 (offset 0)
+Ignoring wrong pointing object 176 0 (offset 0)
+Affiliation coverage: {'matched': 9, 'no_match': 93, 'unresolved': 22, 'source_unavailable': 0}
+Affiliation resolution: {'filter_match': 9, 'no_recognized_filter_match': 93, 'incomplete_extraction': 12, 'no_usable_evidence': 10}
+Affiliation extraction: {'complete': 102, 'incomplete': 12, 'no_usable_evidence': 10}
+API usage: {'sdk_requests': 19, 'input_tokens': 136757, 'output_tokens': 51071, 'cached_input_tokens': 0, 'reasoning_tokens': 23919}
+Wrote markdown briefing: reports/2026-12-10/2026-12-10.md
+Wrote structured briefing: reports/2026-12-10/2026-12-10.json
+Wrote HTML briefing: reports/2026-12-10/2026-12-10.html
+Wrote dashboard index: reports/index.html
