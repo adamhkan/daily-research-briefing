@@ -1,0 +1,8 @@
+Affiliation coverage: {'matched': 16, 'no_match': 80, 'unresolved': 11, 'source_unavailable': 0}
+Affiliation resolution: {'filter_match': 16, 'no_recognized_filter_match': 80, 'incomplete_extraction': 3, 'no_usable_evidence': 8}
+Affiliation extraction: {'complete': 94, 'incomplete': 5, 'no_usable_evidence': 8}
+API usage: {'sdk_requests': 19, 'input_tokens': 128959, 'output_tokens': 48730, 'cached_input_tokens': 0, 'reasoning_tokens': 20507}
+Wrote markdown briefing: reports/2026-12-11/2026-12-11.md
+Wrote structured briefing: reports/2026-12-11/2026-12-11.json
+Wrote HTML briefing: reports/2026-12-11/2026-12-11.html
+Wrote dashboard index: reports/index.html
