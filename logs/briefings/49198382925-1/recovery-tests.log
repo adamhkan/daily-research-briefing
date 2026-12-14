@@ -1,0 +1,35 @@
+✔ retry a runner allocation failure at the 30-minute boundary (3.516557ms)
+✔ wait for 30 minutes after completion, not after the run started (0.241602ms)
+✔ a timed-out manually dispatched run is retried (0.284984ms)
+✔ a long runner wait does not make a freshly recorded failure too old (0.282279ms)
+✔ skip a run that is successful (0.293379ms)
+✔ skip a run that is cancelled (0.174257ms)
+✔ skip a run that is running (0.151764ms)
+✔ skip a run that is queued (0.201728ms)
+✔ skip a run that is already retried automatically or manually (3.391353ms)
+✔ skip a run that is on a different branch (0.350337ms)
+✔ skip a run that is triggered by a different event (0.208691ms)
+✔ skip a run that is failed 24 hours ago (0.157705ms)
+✔ a newer completed run supersedes an older failure (0.323045ms)
+✔ a newer in_progress run supersedes an older failure (0.143388ms)
+✔ a newer queued run supersedes an older failure (0.091131ms)
+✔ use run ID to disambiguate runs created in the same second (0.210234ms)
+✔ skip when a manual rerun starts during the check (0.253044ms)
+✔ no previous daily run is a successful no-op (0.139091ms)
+✔ surface a GitHub API rejection instead of reporting a successful retry (0.671037ms)
+✔ original run dates are stable across midnight and year boundaries (33.402418ms)
+✔ Eastern daylight saving boundaries preserve the previous calendar day (0.331481ms)
+✔ pause all three pilot report dates and resume after the inclusive end (47.836667ms)
+✔ window boundaries use Eastern report date rather than UTC date (1.28634ms)
+✔ original pilot date remains paused on later reruns and preserves report dates (1.770506ms)
+✔ old failed runs cannot spend during current Eastern pilot dates (0.921856ms)
+✔ explicit pause opt-out enables the normal API workflow (0.444362ms)
+✔ invalid configuration fails instead of implicitly enabling paid generation (0.775503ms)
+ℹ tests 27
+ℹ suites 0
+ℹ pass 27
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 135.81133
