@@ -1,0 +1,9 @@
+Affiliation source unavailable for arXiv:2612.28726 (html_link_missing, pdf_too_large)
+Affiliation coverage: {'matched': 18, 'no_match': 77, 'unresolved': 11, 'source_unavailable': 1}
+Affiliation resolution: {'filter_match': 18, 'no_recognized_filter_match': 77, 'incomplete_extraction': 6, 'no_usable_evidence': 6}
+Affiliation extraction: {'complete': 94, 'incomplete': 7, 'no_usable_evidence': 6}
+API usage: {'sdk_requests': 18, 'input_tokens': 121568, 'output_tokens': 45593, 'cached_input_tokens': 0, 'reasoning_tokens': 19684}
+Wrote markdown briefing: reports/2026-12-19/2026-12-19.md
+Wrote structured briefing: reports/2026-12-19/2026-12-19.json
+Wrote HTML briefing: reports/2026-12-19/2026-12-19.html
+Wrote dashboard index: reports/index.html
