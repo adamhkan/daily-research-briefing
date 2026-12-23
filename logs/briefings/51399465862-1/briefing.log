@@ -1,0 +1,63 @@
+Ignoring wrong pointing object 6 0 (offset 0)
+Ignoring wrong pointing object 8 0 (offset 0)
+Ignoring wrong pointing object 10 0 (offset 0)
+Ignoring wrong pointing object 12 0 (offset 0)
+Ignoring wrong pointing object 19 0 (offset 0)
+Ignoring wrong pointing object 32 0 (offset 0)
+Ignoring wrong pointing object 37 0 (offset 0)
+Ignoring wrong pointing object 45 0 (offset 0)
+Ignoring wrong pointing object 6 0 (offset 0)
+Ignoring wrong pointing object 8 0 (offset 0)
+Ignoring wrong pointing object 10 0 (offset 0)
+Ignoring wrong pointing object 12 0 (offset 0)
+Ignoring wrong pointing object 14 0 (offset 0)
+Ignoring wrong pointing object 16 0 (offset 0)
+Ignoring wrong pointing object 28 0 (offset 0)
+Ignoring wrong pointing object 30 0 (offset 0)
+Ignoring wrong pointing object 34 0 (offset 0)
+Ignoring wrong pointing object 48 0 (offset 0)
+Ignoring wrong pointing object 61 0 (offset 0)
+Ignoring wrong pointing object 63 0 (offset 0)
+Ignoring wrong pointing object 71 0 (offset 0)
+Ignoring wrong pointing object 74 0 (offset 0)
+Ignoring wrong pointing object 77 0 (offset 0)
+Ignoring wrong pointing object 79 0 (offset 0)
+Ignoring wrong pointing object 81 0 (offset 0)
+Ignoring wrong pointing object 84 0 (offset 0)
+Ignoring wrong pointing object 87 0 (offset 0)
+Ignoring wrong pointing object 90 0 (offset 0)
+Ignoring wrong pointing object 92 0 (offset 0)
+Ignoring wrong pointing object 94 0 (offset 0)
+Ignoring wrong pointing object 97 0 (offset 0)
+Ignoring wrong pointing object 128 0 (offset 0)
+Ignoring wrong pointing object 130 0 (offset 0)
+Ignoring wrong pointing object 150 0 (offset 0)
+Ignoring wrong pointing object 155 0 (offset 0)
+Ignoring wrong pointing object 157 0 (offset 0)
+Ignoring wrong pointing object 166 0 (offset 0)
+Ignoring wrong pointing object 168 0 (offset 0)
+Ignoring wrong pointing object 170 0 (offset 0)
+Traceback (most recent call last):
+  File "/home/runner/work/daily-research-briefing/daily-research-briefing/src/daily_robotics_briefing/briefing_agent.py", line 132, in _request_validated
+    raw = _responses_create(
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/daily-research-briefing/daily-research-briefing/src/daily_robotics_briefing/briefing_agent.py", line 117, in _responses_create
+    raise ValueError("Model response was incomplete, refused, or empty")
+ValueError: Model response was incomplete, refused, or empty
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/runner/work/daily-research-briefing/daily-research-briefing/src/daily_robotics_briefing/main.py", line 183, in <module>
+    main()
+  File "/home/runner/work/daily-research-briefing/daily-research-briefing/src/daily_robotics_briefing/main.py", line 106, in main
+    result = create_daily_briefing(
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/daily-research-briefing/daily-research-briefing/src/daily_robotics_briefing/briefing_agent.py", line 316, in create_daily_briefing
+    result = _request_validated(
+             ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/daily-research-briefing/daily-research-briefing/src/daily_robotics_briefing/briefing_agent.py", line 140, in _request_validated
+    raise ValueError(f"{schema.__name__} failed validation after two attempts") from exc
+ValueError: ExecutiveOutput failed validation after two attempts
