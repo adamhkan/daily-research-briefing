@@ -1,0 +1,10 @@
+Affiliation source unavailable for arXiv:2612.38731 (html_link_missing, pdf_too_large)
+Rotated text discovered. Output will be incomplete.
+Affiliation coverage: {'matched': 11, 'no_match': 75, 'unresolved': 9, 'source_unavailable': 1}
+Affiliation resolution: {'filter_match': 11, 'no_recognized_filter_match': 75, 'incomplete_extraction': 3, 'no_usable_evidence': 7}
+Affiliation extraction: {'complete': 86, 'incomplete': 3, 'no_usable_evidence': 7}
+API usage: {'sdk_requests': 16, 'input_tokens': 110367, 'output_tokens': 41846, 'cached_input_tokens': 0, 'reasoning_tokens': 18256}
+Wrote markdown briefing: reports/2026-12-25/2026-12-25.md
+Wrote structured briefing: reports/2026-12-25/2026-12-25.json
+Wrote HTML briefing: reports/2026-12-25/2026-12-25.html
+Wrote dashboard index: reports/index.html
