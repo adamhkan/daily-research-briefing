@@ -1,0 +1,9 @@
+Rotated text discovered. Output will be incomplete.
+Affiliation coverage: {'matched': 11, 'no_match': 69, 'unresolved': 8, 'source_unavailable': 0}
+Affiliation resolution: {'filter_match': 11, 'no_recognized_filter_match': 68, 'incomplete_extraction': 2, 'no_usable_evidence': 7}
+Affiliation extraction: {'complete': 79, 'incomplete': 2, 'no_usable_evidence': 7}
+API usage: {'sdk_requests': 16, 'input_tokens': 101626, 'output_tokens': 39827, 'cached_input_tokens': 0, 'reasoning_tokens': 17700}
+Wrote markdown briefing: reports/2027-01-01/2027-01-01.md
+Wrote structured briefing: reports/2027-01-01/2027-01-01.json
+Wrote HTML briefing: reports/2027-01-01/2027-01-01.html
+Wrote dashboard index: reports/index.html
